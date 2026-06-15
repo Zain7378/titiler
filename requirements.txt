@@ -1,0 +1,30 @@
+# Core titiler packages
+titiler-core==2.0.2
+titiler-application==2.0.2
+titiler-extensions==2.0.2
+titiler-mosaic==2.0.2
+titiler-xarray==2.0.2
+
+# ASGI server
+uvicorn==0.46.0
+
+# Key application & data layers (pinned for runtime logic)
+fastapi==0.136.1
+pydantic==2.13.3
+pydantic-settings==2.14.0
+starlette==1.0.0
+starlette-cramjam==0.7.0
+morecantile==7.0.3
+geojson-pydantic==2.1.1
+simplejson==4.1.1
+xarray==2026.4.0
+
+# Critical Cloud Storage Drivers (Required for cloud-native streaming)
+google-cloud-storage
+gcsfs
+
+# Geospatial engines (Unpinned to prevent Python version mismatch failures)
+rioxarray
+rasterio
+rio-tiler
+numpy
